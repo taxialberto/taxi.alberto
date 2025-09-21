@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Taxi Alberto · Cómpeta · Traslados Aeropuerto Málaga</title>
+  <meta name="description" content="Taxi Alberto en Cómpeta (Málaga). Traslados al Aeropuerto de Málaga, servicios locales y tours como Bodega Bentomiz. 7 plazas, vehículo amplio y cómodo. Reserva por WhatsApp o teléfono.">
+  <meta property="og:title" content="Taxi Alberto · Cómpeta · Traslados Aeropuerto Málaga">
+  <meta property="og:description" content="Traslados al Aeropuerto de Málaga, servicios locales y tours. Reserva fácil por WhatsApp o teléfono.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f172a'/%3E%3Cpath d='M12 40h40l-3 8H15l-3-8zm8-16h24l6 12H14l6-12zm4-8h16l2 8H22l2-8z' fill='%23ffffff'/%3E%3C/svg%3E">
+  <style>
+    :root{
+      --bg:#0f172a; /* slate-900 */
+      --panel:#0b1220; /* slightly darker */
+      --text:#e5e7eb; /* zinc-200 */
+      --muted:#94a3b8; /* slate-400 */
+      --accent:#00b37e; /* teal/green accent */
+      --accent-2:#38bdf8;
+      --ring: 0 0 0 3px color-mix(in oklab, var(--accent) 40%, transparent);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;height:100%;background:radial-gradient(1200px 800px at 80% -10%, rgba(56,189,248,.15), transparent), var(--bg);color:var(--text);font:16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji'}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1100px;margin-inline:auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:42px;height:42px;display:grid;place-items:center;border-radius:10px;background:linear-gradient(135deg, var(--accent), var(--accent-2));box-shadow:0 10px 30px rgba(0,0,0,.35)}
+    .logo svg{width:26px;height:26px}
+    .brand h1{font-size: clamp(20px, 2.6vw, 28px);margin:0;font-weight:700;letter-spacing:.2px}
+    .muted{color:var(--muted)}
+    .lang{display:flex;gap:8px;align-items:center}
+    .chip{border:1px solid rgba(255,255,255,.12);padding:8px 12px;border-radius:999px;cursor:pointer;transition:all .2s}
+    .chip[aria-pressed="true"]{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.25)}
+    .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center;padding:34px 0}
+    .glass{background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.12);backdrop-filter: blur(8px);border-radius:18px;box-shadow: 0 10px 40px rgba(0,0,0,.35)}
+    .panel{padding:28px}
+    h2{font-size: clamp(22px, 3.2vw, 34px);margin:0 0 12px}
+    p{margin:0 0 12px}
+    .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:12px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.06);transition:transform .08s ease, background .2s}
+    .btn:hover{transform:translateY(-1px);background:rgba(255,255,255,.1)}
+    .btn.primary{background:linear-gradient(135deg, var(--accent), var(--accent-2));border-color:transparent;color:#06121a;font-weight:700}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+    .card{padding:18px;border-radius:16px;border:1px solid rgba(255,255,255,.12);background:linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.02))}
+    .card h3{margin:0 0 8px;font-size:18px}
+    .badge{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--muted)}
+    .divider{height:1px;background:linear-gradient(90deg, transparent, rgba(255,255,255,.18), transparent);margin:26px 0}
+    .list{display:grid;gap:8px;margin:6px 0 0;padding:0;list-style:none}
+    .list li{display:flex;align-items:flex-start;gap:10px}
+    .svg{width:18px;height:18px;flex:0 0 18px}
+    .contact{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .field{display:grid;gap:6px}
+    input, textarea, select{background:#0b1323;border:1px solid rgba(255,255,255,.1);color:var(--text);border-radius:12px;padding:12px 14px;font:inherit}
+    input:focus,textarea:focus,select:focus{outline:none;box-shadow:var(--ring)}
+    .map{aspect-ratio:16/9;border:0;width:100%;border-radius:14px;filter:grayscale(.1) contrast(1.05);}
+    footer{padding:30px 0 50px;color:var(--muted);font-size:14px}
+    .mono{font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace}
+    .only-en,[data-lang="en"] .only-es{display:none}
+    [data-lang="en"] .only-en{display:initial}
+    @media (max-width: 920px){
+      .hero{grid-template-columns:1fr;gap:16px}
+      .grid{grid-template-columns:1fr;gap:12px}
+      .contact{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body data-lang="es">
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M4 16h16l-1.6 4H5.6L4 16Z" fill="#001018"/><path d="M7 8h10l3 6H4l3-6Z" fill="#001018"/><path d="M9 4h6l1 4H8l1-4Z" fill="#001018"/></svg>
+        </div>
+        <div>
+          <h1>Taxi Alberto · Cómpeta</h1>
+          <div class="badge"><svg class="svg" viewBox="0 0 24 24" fill="none"><path d="M12 2l3 7 7 .5-5.3 4.7 1.7 7.3L12 17l-6.4 4.5 1.7-7.3L2 9.5 9 9l3-7z" fill="currentColor"/></svg> 7 plazas · Volkswagen Caravelle · Aeropuerto Málaga</div>
+        </div>
+      </div>
+      <div class="lang" title="Idioma / Language">
+        <button class="chip" data-switch="es" aria-pressed="true">🇪🇸 ES</button>
+        <button class="chip" data-switch="en" aria-pressed="false">🇬🇧 EN</button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="glass panel">
+        <h2 class="only-es">Traslados cómodos y puntuales desde Cómpeta</h2>
+        <h2 class="only-en">Comfortable, on‑time rides from Cómpeta</h2>
+        <p class="muted only-es">Especialistas en <strong>Aeropuerto de Málaga</strong>, servicios locales y <strong>tours</strong> como Bodega Bentomiz. Con espacio para familias y equipaje.</p>
+        <p class="muted only-en">We specialize in <strong>Málaga Airport</strong> transfers, local rides and <strong>tours</strong> like Bodega Bentomiz — plenty of room for families and luggage.</p>
+
+        <div class="actions">
+          <a class="btn primary" href="https://wa.me/34634475966?text=Hola%20Taxi%20Alberto%2C%20quisiera%20reservar%20un%20traslado%20desde%20..." target="_blank" rel="noopener">
+            <svg class="svg" viewBox="0 0 24 24" fill="none"><path d="M12 2a10 10 0 1 0 6.32 17.9L22 22l-2.1-3.7A10 10 0 0 0 12 2z" stroke="#001018" stroke-width="1.5"/><path d="M16.9 14.2c-.1.3-.6.6-1 .7-.3.1-.7.1-1.1 0-.3-.1-.7-.2-1.1-.4-.8-.4-1.6-1-2.3-1.8-.3-.3-.6-.7-.8-1.1-.2-.4-.4-.8-.5-1.2-.1-.4 0-.8.1-1.1.1-.4.4-.7.7-.8.2-.1.5-.1.7 0 .2.1.4.3.5.5l.4.8c.1.2.1.4 0 .6-.1.2-.2.3-.3.5l-.2.2c-.1.1-.1.2 0 .4.2.3.5.7.8 1 .3.3.7.6 1 .8.1.1.3.1.4 0l.3-.2c.2-.1.3-.2.5-.2.2-.1.4-.1.6 0l.9.4c.2.1.4.3.5.5.2.3.1.6 0 .8z" fill="#001018"/></svg>
+            <span class="only-es">Reservar por WhatsApp</span><span class="only-en">Book via WhatsApp</span>
+          </a>
+          <a class="btn" href="tel:+34634475966">
+            <svg class="svg" viewBox="0 0 24 24" fill="none"><path d="M6 2h4l2 6-3 2a15 15 0 0 0 6 6l2-3 6 2v4c0 1-1 2-2 2A18 18 0 0 1 2 8c0-1 1-2 2-2h2z" fill="currentColor"/></svg>
+            +34 634 475 966
+          </a>
+          <a class="btn" href="mailto:taxialberto2@gmail.com?subject=Reserva%20Taxi%20Alberto&body=Hola%2C%20me%20gustar%C3%ADa%20reservar%20para...">
+            <svg class="svg" viewBox="0 0 24 24" fill="none"><path d="M3 5h18v14H3z" stroke="currentColor" stroke-width="1.3"/><path d="M3 6l9 7 9-7" stroke="currentColor" stroke-width="1.3"/></svg>
+            taxialberto2@gmail.com
+          </a>
+        </div>
+
+        <div class="grid">
+          <div class="card">
+            <h3 class="only-es">Aeropuerto Málaga</h3>
+            <h3 class="only-en">Málaga Airport</h3>
+            <p class="muted only-es">Recogidas con cartel, seguimiento de vuelo y sillas infantiles bajo petición.</p>
+            <p class="muted only-en">Meet-and-greet, flight tracking and child seats on request.</p>
+          </div>
+          <div class="card">
+            <h3 class="only-es">Cómpeta · Axarquía</h3>
+            <h3 class="only-en">Cómpeta · Axarquía</h3>
+            <p class="muted only-es">Servicios locales y comarcales: Torre del Mar, Nerja, Vélez-Málaga…</p>
+            <p class="muted only-en">Local & regional rides: Torre del Mar, Nerja, Vélez‑Málaga…</p>
+          </div>
+          <div class="card">
+            <h3 class="only-es">Tours & Bodegas</h3>
+            <h3 class="only-en">Winery Tours</h3>
+            <p class="muted only-es">Experiencias como Bodega Bentomiz: catas, almuerzo y vendimia.</p>
+            <p class="muted only-en">Experiences like Bodega Bentomiz: tastings, lunch & harvest tour.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="glass panel">
+        <h3 class="only-es">Por qué viajar conmigo</h3>
+        <h3 class="only-en">Why ride with me</h3>
+        <ul class="list">
+          <li><svg class="svg" viewBox="0 0 24 24" fill="none"><path d="M5 12l4 4L19 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="only-es">Puntualidad y comunicación clara en cada reserva.</span>
+            <span class="only-en">Punctual and clear communication for every booking.</span>
+          </li>
+          <li><svg class="svg" viewBox="0 0 24 24" fill="none"><path d="M12 2l7 4v6c0 5-3.5 8-7 10C8.5 20 5 17 5 12V6l7-4z" stroke="currentColor" stroke-width="1.5"/></svg>
+            <span class="only-es">Vehículo amplio (7 plazas) con gran maletero.</span>
+            <span class="only-en">Spacious 7‑seater with generous luggage space.</span>
+          </li>
+          <li><svg class="svg" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h10M4 17h7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <span class="only-es">Factura disponible y métodos de pago flexibles.</span>
+            <span class="only-en">Invoice available and flexible payment methods.</span>
+          </li>
+        </ul>
+        <div class="divider"></div>
+        <h3 class="only-es">Tarifas orientativas</h3>
+        <h3 class="only-en">Indicative fares</h3>
+        <ul class="list">
+          <li><span class="mono">Cómpeta → AGP</span> · <span class="muted only-es">Consulta precio fijo según fecha y horario.</span><span class="muted only-en">Ask for fixed price depending on date & time.</span></li>
+          <li><span class="mono">Cómpeta → Torre del Mar</span> · <span class="muted only-es">Precio local.</span><span class="muted only-en">Local fare.</span></li>
+          <li><span class="mono">Tours Bentomiz</span> · <span class="muted only-es">Pack a medida.</span><span class="muted only-en">Custom package.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="glass panel">
+      <h2 class="only-es">Reserva rápida</h2>
+      <h2 class="only-en">Quick booking</h2>
+      <p class="muted only-es">Envíame los datos y te confirmaré en seguida.</p>
+      <p class="muted only-en">Send details and I’ll confirm shortly.</p>
+      <form id="form" class="contact" onsubmit="return openWhatsApp(event)">
+        <div class="field">
+          <label class="only-es" for="name">Nombre</label>
+          <label class="only-en" for="name">Name</label>
+          <input id="name" name="name" placeholder="John Doe" required>
+        </div>
+        <div class="field">
+          <label class="only-es" for="date">Fecha & hora</label>
+          <label class="only-en" for="date">Date & time</label>
+          <input id="date" name="date" type="datetime-local" required>
+        </div>
+        <div class="field">
+          <label class="only-es" for="from">Origen</label>
+          <label class="only-en" for="from">From</label>
+          <input id="from" name="from" placeholder="Cómpeta / Málaga AGP" required>
+        </div>
+        <div class="field">
+          <label class="only-es" for="to">Destino</label>
+          <label class="only-en" for="to">To</label>
+          <input id="to" name="to" placeholder="Aeropuerto / Torre del Mar" required>
+        </div>
+        <div class="field">
+          <label class="only-es" for="pax">Pasajeros</label>
+          <label class="only-en" for="pax">Passengers</label>
+          <select id="pax" name="pax">
+            <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option>
+          </select>
+        </div>
+        <div class="field" style="grid-column:1/-1">
+          <label class="only-es" for="notes">Notas</label>
+          <label class="only-en" for="notes">Notes</label>
+          <textarea id="notes" name="notes" rows="3" placeholder="Nº vuelo, silla infantil, equipaje extra…"></textarea>
+        </div>
+        <div style="grid-column:1/-1;display:flex;gap:10px;flex-wrap:wrap">
+          <button class="btn primary" type="submit">
+            <span class="only-es">Enviar por WhatsApp</span><span class="only-en">Send via WhatsApp</span>
+          </button>
+          <a class="btn" href="mailto:taxialberto2@gmail.com?subject=Reserva%20Taxi%20Alberto" id="mailto">
+            <span class="only-es">O por email</span><span class="only-en">Or by email</span>
+          </a>
+        </div>
+      </form>
+    </section>
+
+    <section class="glass panel">
+      <h2 class="only-es">Ubicación</h2>
+      <h2 class="only-en">Location</h2>
+      <p class="muted only-es">Con base en <strong>Cómpeta (Málaga)</strong>. Atendemos la Axarquía y el Aeropuerto de Málaga.</p>
+      <p class="muted only-en">Based in <strong>Cómpeta (Málaga)</strong>. Serving Axarquía & Málaga Airport.</p>
+      <div style="margin-top:14px">
+        <iframe class="map" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=C%C3%B3mpeta%2C%20M%C3%A1laga&output=embed">
+        </iframe>
+      </div>
+    </section>
+
+    <footer>
+      <div class="divider"></div>
+      <div style="display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between">
+        <div>
+          <strong>Taxi Alberto</strong> · <span class="muted">Cómpeta, Málaga</span><br>
+          <a href="tel:+34634475966">+34 634 475 966</a> · <a href="mailto:taxialberto2@gmail.com">taxialberto2@gmail.com</a>
+        </div>
+        <div class="muted">© <span id="year"></span> Taxi Alberto · <span class="only-es">Todos los derechos reservados</span><span class="only-en">All rights reserved</span></div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Language toggle
+    const root = document.body;
+    document.querySelectorAll('[data-switch]').forEach(btn=>{
+      btn.addEventListener('click',()=>{
+        const lang = btn.dataset.switch;
+        root.setAttribute('data-lang', lang);
+        document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed', c===btn ? 'true' : 'false'));
+      });
+    });
+    // WhatsApp compose
+    function openWhatsApp(e){
+      e.preventDefault();
+      const f = e.target;
+      const name = encodeURIComponent(f.name.value.trim());
+      const date = encodeURIComponent(f.date.value);
+      const from = encodeURIComponent(f.from.value.trim());
+      const to = encodeURIComponent(f.to.value.trim());
+      const pax = encodeURIComponent(f.pax.value);
+      const notes = encodeURIComponent(f.notes.value.trim());
+      const lang = document.body.getAttribute('data-lang') || 'es';
+      const intro = lang==='en' ? 'Hello Taxi Alberto, I would like to book:' : 'Hola Taxi Alberto, me gustaría reservar:';
+      const lines = [
+        intro,
+        `• ${lang==='en'?'Name':'Nombre'}: ${name}`,
+        `• ${lang==='en'?'Date':'Fecha'}: ${date}`,
+        `• ${lang==='en'?'From':'Origen'}: ${from}`,
+        `• ${lang==='en'?'To':'Destino'}: ${to}`,
+        `• ${lang==='en'?'Passengers':'Pasajeros'}: ${pax}`,
+        notes ? `• ${lang==='en'?'Notes':'Notas'}: ${notes}` : ''
+      ].filter(Boolean).join('%0A');
+      const url = `https://wa.me/34634475966?text=${lines}`;
+      window.open(url, '_blank');
+      return false;
+    }
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TaxiService",
+    "name": "Taxi Alberto",
+    "areaServed": ["Cómpeta", "Axarquía", "Málaga Airport"],
+    "telephone": "+34 634 475 966",
+    "email": "taxialberto2@gmail.com",
+    "url": "https://example.com/taxi-alberto",
+    "servesCuisine": null,
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Cómpeta",
+      "addressRegion": "Málaga",
+      "addressCountry": "ES"
+    },
+    "hasMap": "https://www.google.com/maps?q=C%C3%B3mpeta%2C%20M%C3%A1laga",
+    "availableLanguage": ["es", "en"],
+    "description": "Traslados cómodos y puntuales desde Cómpeta. Especialistas en Aeropuerto de Málaga, servicios locales y tours como Bodega Bentomiz.",
+    "vehicle": {
+      "@type": "Vehicle",
+      "name": "Volkswagen Caravelle",
+      "seatingCapacity": 7
+    }
+  }
+  </script>
+</body>
+</html>
